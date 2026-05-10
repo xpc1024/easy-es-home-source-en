@@ -2,10 +2,10 @@ module.exports = [
     {text: '💋Home', link: '/'},
     {
         text: '🔞Doc', link: '/pages/7ead0d/', items: [
-            {text: 'v3.0.1(current version)', link: '/pages/7ead0d/'},
+            {text: 'v3.0.2(current version)', link: '/pages/7ead0d/'},
             {
                 text: 'What\'s New', items: [
-                    {text: 'What\' s New In Easy-Es v3.0.1?', link: '/pages/5b343a/'},
+                    {text: 'What\' s New In Easy-Es v3.0.2?', link: '/pages/5b344d/'},
                 ]
             },
             {

@@ -22,9 +22,9 @@ features: # 可选的
 
 postList: none
 notices: # 可选的
-    - id: Easy-Es-3.0.1
-      title: 🚀 Easy-Es v3.0.1 published！
-      content: '<div><ul><li>2026-01</li><li>v3.0.1</li></ul></div><p style="text-align: right;"><a href="/pages/5b343a/">View details</a></p>'
+    - id: Easy-Es-3.0.2
+      title: 🚀 Easy-Es v3.0.2 published！
+      content: '<div><ul><li>2026-04</li><li>v3.0.2</li></ul></div><p style="text-align: right;"><a href="/pages/5b344d/">View details</a></p>'
       isHtmlContent: true
 ---
 <Notice :data="$frontmatter.notices"/>
