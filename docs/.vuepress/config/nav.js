@@ -43,6 +43,7 @@ module.exports = [
         text: '💫Recommend', items: [
             {text: 'Doc-Apis', link: 'https://www.doc-apis.com/'},
             {text: 'Fitness plan automatic generation system', link: 'https://github.com/xpc1024/plan-all'},
+            {text: 'hanflow',link: 'https://hanflow.icu/'},
             {text: 'Vuepress-theme-vdoing', link: 'https://doc.xugaoyi.com/'}
         ]
     },

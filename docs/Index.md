@@ -57,10 +57,10 @@ notices: # 可选的
   bgColor: '#FFB6C1'
   textColor: '#FFFFFF'
 
-- name: MingDao Cloud
-  desc: Quickly respond to business needs, from "IT backstabber" to "IT hero"
-  avatar: /img/sponsor/mingdao-logo.jpg
-  link: https://www.mingdao.com?s=utm_67&utm_source=easy-es&utm_medium=banner&utm_campaign=IT%E7%BD%91%E7%AB%99&utm_content=IT%E8%B5%8B%E8%83%BD%E4%B8%9A%E5%8A%A1
+- name: LCA Cloud
+  desc: Cloud servers, game servers, and global VPS...
+  avatar: /img/sponsor/lcy-logo.png
+  link: https://www.lcayun.com/?utm_source=easy_es&utm_medium=referral&utm_content=home_en
   bgColor: '#1E90FF'
   textColor: '#FFFFFF'
 
