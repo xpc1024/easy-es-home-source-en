@@ -10,7 +10,7 @@ module.exports = function advHtml() {
     `<a name="adv" class="none" href="https://easysearch.cn" target="_blank">
       <img className="no-zoom" height="60" width="224" src="/img/sponsor/easysearch-banner.png">
     </a>`,
-    `<a name="adv" class="none" href="https://www.lcayun.com/?utm_source=easy_es&utm_medium=referral&utm_content=docs_cn" target="_blank">
+    `<a name="adv" class="none" href="https://www.lcayun.com/?utm_source=easy_es&utm_medium=referral&utm_content=docs_en" target="_blank">
       <img className="no-zoom" height="60" width="224" src="/img/sponsor/lcy.jpg">
     </a>`,
     `<a name="adv" class="none" href="https://ai.haozcloud.com" target="_blank">
